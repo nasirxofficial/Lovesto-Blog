@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoveTales Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #fff0f5;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff69b4;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      border-bottom: 5px solid #ff1493;
+    }
+
+    .button-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 20px;
+      gap: 15px;
+    }
+
+    .btn {
+      padding: 15px 20px;
+      border: none;
+      color: white;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      min-width: 180px;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .romantic { background-color: #e75480; }
+    .adult-story { background-color: #c71585; }
+    .adult-video { background-color: #8b008b; }
+    .telegram { background-color: #0088cc; }
+
+    .section {
+      margin: 20px;
+      padding: 15px;
+      border-radius: 10px;
+      background-color: #ffe4e1;
+    }
+
+    .section h3 {
+      margin-top: 0;
+      color: #d63384;
+      text-align: center;
+    }
+
+    .desc-box {
+      background-color: #fdf5e6;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #f5c6cb;
+      color: #444;
+    }
+
+    .story-box {
+      background: #ffffff;
+      border: 1px solid #e0d7e5;
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 14px rgba(214,51,108,0.08);
+      position: relative;
+    }
+
+    .story-thumbnail {
+      width: 100%;
+      max-height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .story-title {
+      background-color: #ffe6ea;
+      padding: 10px;
+      font-size: 22px;
+      font-weight: 600;
+      color: #b3003b;
+      border-radius: 6px;
+      margin: 8px 0;
+      text-align: center;
+    }
+
+    .story-summary {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2c3e50; /* ডার্ক ব্লু-গ্রে, প্রফেশনাল আর স্টাইলিশ */
+  line-height: 1.6;
+  margin: 15px 0;
+  border-left: 4px solid #3498db; /* বাঁ দিকে হাইলাইট স্টাইল */
+  padding-left: 10px;
+  background-color: #f4f6f7; /* হালকা ব্যাকগ্রাউন্ড যাতে আলাদা মনে হয় */
+}
+
+    .story-content {
+  font-size: 16px;
+  color: #111;
+  line-height: 1.7;
+  margin: 10px 0;
+  overflow: hidden;
+  max-height: 17em; /* ← 10 লাইনের মতন হবে */
+  transition: max-height 0.5s ease;
+  white-space: pre-line;
+}
+
+.story-box.expanded .story-content {
+  max-height: none;
+}
+
+.read-more-btn {
+  background-color: #5a189a;
+  color: white;
+  border: none;
+  padding: 6px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+    .ad-container {
+      margin-top: 15px;
+      border: 1px solid #f0d6e5;
+      padding: 12px;
+      border-radius: 8px;
+      background: #fff5f9;
+    }
+
+    .ad-banner {
+      display: block;
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+
+    .ad-label {
+      font-size: 12px;
+      color: #888;
+      margin-top: 4px;
+      text-align: right;
+    }
+
+    .more-section {
+      text-align: center;
+      margin-top: 50px;
+      padding-bottom: 40px;
+    }
+
+    .more-label {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 8px;
+    }
+
+    .more-button {
+      background: #ff6600;
+      padding: 14px 30px;
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 17px;
+      display: inline-block;
+      box-shadow: 0 6px 18px rgba(255,102,0,0.4);
+      transition: filter .2s;
+    }
+
+    .more-button:hover {
+      filter: brightness(1.05);
+    }
+
+    .banner-box {
+      margin-top: 15px;
+      background-color: #fafad2;
+      padding: 10px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .download-section {
+      margin: 20px;
+      padding: 15px;
+      background-color: #e0ffff;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .download-button {
+      padding: 12px 20px;
+      background-color: #00bfff;
+      color: white;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+
+    .download-description {
+      margin-top: 10px;
+      background-color: #add8e6;
+      padding: 10px;
+      border-radius: 10px;
+      color: #333;
+    }
+
+    @media (max-width: 600px) {
+      .btn {
+        font-size: 16px;
+        min-width: 140px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>LoveTales Hub</header>
+
+  <div class="button-container">
+    <a class="btn romantic" href="romantic.html">রোমান্টিক গল্প</a>
+    <a class="btn adult-story" href="18plus-story.html">১৮+ গল্প</a>
+    <a class="btn adult-video" href="18plus-video.html">১৮+ ভিডিও</a>
+    <a class="btn telegram" href="https://t.me/viralVideoLink_hub" target="_blank">টেলিগ্রাম</a>
+  </div>
+
+  <div class="section">
+    <h3>টেলিগ্রামে জয়েন করুন</h3>
+    <div class="desc-box">
+      এখানে নিয়মিত রোমান্টিক ও ১৮+ ভিডিও শেয়ার করা হয়। যদি আপনি আপডেট সবার আগে পেতে চান, তাহলে এখনই আমাদের <strong>টেলিগ্রাম চ্যানেলে</strong> জয়েন করুন!
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>একটি বিশেষ ঘোষণা</h3>
+    <div class="desc-box">
+      আপনার মতামত বা পরামর্শ আমাদের জানাতে পারেন টেলিগ্রামের মাধ্যমে। ধন্যবাদ আপনার ভালোবাসার জন্য ❤️
+    </div>
+  </div>
+
+  <!-- গল্প বক্স শুরু -->
+  <div class="story-box">
+    <img src="images/thumb1.jpg" class="story-thumbnail" alt="গল্প ১ থাম্বনে">
+  <div class="story-summary">📝 স্বামী স্ত্রীর রোমান্টিক ভালোবাসার গল্প </div>
+  <div class="story-content" id="story1">
+"আমার নিচে মানে এই... দেখো না সোনা, প্রচণ্ড ব্যথা করছে। সহ্য করতে পারছি না।"
+"কী কারণে ব্যথা করছে, ডাক্তার ডাকব?"
+"আরে আমি জানি না কেন ব্যথা করছে!"
+"তুমি কী করেছ বা না করেছ সেটা আল্লাহ জানে, এখন হয়তো সেই কারণেই ব্যথা করছে।"
+"আমি আবার কী করলাম? কিছু হলেই দোষ আমার হয়ে যায়! এখন ওয়েট করো, ডাক্তারকে কল করছি।"
+
+তানভীর পকেট থেকে ফোন বের করতেই, নীলা ছোঁ মেরে ফোনটা কেড়ে নিল।
+"এটা কী করছো নীলা? ফোনটা নিয়ে নিলে কেন? ডাক্তারকে না ডাকলে ব্যথা কমবে কীভাবে?"
+"আর এই ডাক্তারের কাছে যেতে হবে কেন? আমার কি কোনও লজ্জা নেই?"
+"এটা তো মহিলা ডাক্তার! চিকিৎসা না করলে তুমি ঠিক হবে কীভাবে?"
+"তুমি তো আছো, তুমি ঠিক করে দাও!"
+"আমি কি ডাক্তার? কষ্ট দিয়েছি মানে?"
+"যে কষ্ট দিয়েছে, তার দায়িত্ব কষ্টটা লাঘব করাও! তুমি ঠিক করবে!"
+"মানে, আমি ঠিক করব! আমি কি আর ডাক্তারের কাছে যেতে পারব না?"
+"আচ্ছা, দেখি চেষ্টা করে ঠিক করা যায় কি না।"
+
+"আসো, আমি শুয়ে পড়েছি।" — কথাটা বলেই নীলা বিছানায় শুয়ে পড়ল।
+তানভীর কিছুটা অবাক হয়ে তাকিয়ে আছে। তার মনে হচ্ছে, নীলার আসলে কোনো ব্যথা নেই, সে শুধু আদরের জন্য এই বাহানা করছে।
+
+"কি গো, ওখানে দাঁড়িয়ে থাকবে? এখানে আসবে না?"
+"আসছি!"
+তানভীর পাশে এসে বসতেই নীলা তার আঁচলটা সরিয়ে দিল। তানভীরের হাত নীলার নাভির কাছে ছোঁয়া লাগতেই নীলা সামান্য মুচড়ে উঠল।
+
+"আরে কোথায় হাত দিচ্ছো? ব্যথা তো কোমরে করছে, পেটে না! সারাদিন শুধু দুষ্টুমি!"
+"তুমি তো বললে নিচে!"
+"হ্যাঁ, কোমরের একটু নিচে!"
+
+তানভীর বুঝে গেল, এটা আসলে একটা আদরের আহ্বান। সে আলতো করে নীলার কোমরে হাত বুলিয়ে দিতে লাগল। নীলা ঠোঁট কামড়ে অনুভব করছিল সেই কোমল স্পর্শ। কিছুক্ষণ পর হঠাৎ নীলা বলল:
+"কি গো, থেমে গেলে কেন? ভালোই তো লাগছে।"
+
+তানভীর নিজের ঠোঁট নীলার কোমরে ছুঁয়ে দিল। নীলা শিহরে উঠল। এক পর্যায়ে তানভীর তাকে জড়িয়ে ধরল, আর নীলা ও তানভীর একে অপরের ঠোঁটে চুম্বন করছিল ঠিক তখনই ফোনটা জোরে বেজে উঠল।
+
+তানভীর ফোন হাতে নিল — স্ক্রিনে দেখা গেল "আলিশা কলিং..."
+আলিশা তার ফুপাতো বোন, যাকে নীলা সহ্য করতে পারে না।
+"১ মিনিট, আমি আসছি" বলে তানভীর ফোন নিয়ে বারান্দায় গেল।
+
+আলিশা বলল,
+"এতক্ষণ ধরে ফোন ধরছো না কেন?"
+"কাজে ব্যস্ত ছিলাম। কী হয়েছে?"
+"এখনই গাড়ি নিয়ে এয়ারপোর্টে চলে এসো। আমি এসে গেছি!"
+"তুই তো আমেরিকায় ছিলি!"
+"আজকের ফ্লাইটে ফিরেছি, সারপ্রাইজ দিতে চেয়েছি!"
+
+তানভীর অবাক হয়ে গেল। হঠাৎ পেছনে তাকিয়ে দেখে, নীলা দাঁড়িয়ে আছে। চোখে বিরক্তি স্পষ্ট।
+"এখানে দাঁড়িয়ে আছো কেন?"
+"দাঁড়িয়ে থাকলে সমস্যা?"
+"তোমার জায়গা আমার বুকে, তুমি শুধু এই বুকে থাকবে!"
+
+নীলা কোনও কথা না বলে চলে গেল। তানভীর বুঝে গেল, নীলা খুশি না।
+
+✦ ✦ ✦
+
+এয়ারপোর্টে গিয়ে তানভীর আলিশাকে দেখল— শর্ট স্কার্ট পরা, আধুনিক রূপে।
+আলিশা দৌড়ে এসে তানভীরকে জড়িয়ে ধরল।
+"ওহ মাই কিউট বয়, এত হ্যান্ডসাম কে হতে বলেছে তোমায়!"
+
+তানভীর বিব্রত হয়ে বলল,
+"এসব কী বলছো, আমি তো অনেক আগেই তোমাকে বুঝিয়ে বলেছি!"
+"মজা করছিলাম, তবে আমি আগে তোমার জীবনে ছিলাম!"
+
+আলিশা আগে তানভীরকে ভালোবাসত, সে ব্যাপারটা নীলা জানত এবং পছন্দ করত না।
+
+✦ ✦ ✦
+
+বাড়ি ফিরে আলিশা নীলাকে জড়িয়ে ধরল,
+"ভাবি, তোমার বরকে একটু নিয়ে যাচ্ছি!"
+
+নীলা শুধু মুচকি হাসল, তবে বুকের ভেতর ঝড়। সে দেখতে পেল, তানভীরও কোন আপত্তি করল না।
+
+✦ ✦ ✦
+
+আলিশা বলল,
+"ভাবি, আজ বিকেলে আমার হবু বর রিয়ানের সঙ্গে দেখা করতে যাব।"
+
+নীলা তখন চুপ, কিছুই বলে না।
+
+✦ ✦ ✦
+
+পরের দৃশ্যে, তানভীর বিরক্ত হয়ে নীলাকে বলে,
+"আজ বিকেলে আমরা রিয়ানের সাথে দেখা করতে যাব। আশা করি তুমি যাবে।"
+
+তারপর চলে যায়।
+নীলা মনে মনে ভেবে বসে, সব কিছু শেষ হয়ে গেল বুঝি! সে দৌড়ে তানভীরের পেছনে যায়, পেছন থেকে জড়িয়ে ধরে কেঁদে বলে,
+"আমায় ক্ষমা করে দাও। আমি তোমায় অনেক ভালোবাসি। তোমার ভাগ কাউকে দিতে পারব না।"
+
+তানভীর মুচকি হেসে বলল,
+"পাগলিটা, ভালোবাসায় সন্দেহ এলে সম্পর্ক ভেঙে যায়। বেঁচে থাকুক এমন সব নিঃস্বার্থ ভালোবাসা..."</div>
+  <button class="read-more-btn" onclick="toggleStory(this)">আরো পড়ুন</button>
+</div>
+    <div class="ad-container">
+      <a href="https://your-affiliate-link.com" target="_blank">
+        <img src="https://via.placeholder.com/700x100?text=Romantic+Gift+Banner" class="ad-banner" alt="Romantic Gift Ad">
+      </a>
+      <div class="ad-label">Sponsored</div>
+    </div>
+  </div>
+
+  <div class="download-section">
+    <a class="download-button" href="https://example.com/yourvideo.mp4" target="_blank"> ডাউনলোড করুন</a>
+    <div class="download-description">
+      আজকের স্পেশাল ভিডিও দেখতে ডাউনলোড বাটনে ক্লিক করুন
+    </div>
+  </div>
+
+  <footer style="text-align: center; padding: 20px; background-color: #f8f8f8;">
+    <p>© 2025 Story And Viral video </p>
+    <div style="margin-top: 10px;">
+      <a href="https://facebook.com" target="_blank" style="margin: 0 10px;">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" width="30" height="30">
+      </a>
+      <a href="https://instagram.com" target="_blank" style="margin: 0 10px;">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" width="30" height="30">
+      </a>
+      <a href="https://tiktok.com" target="_blank" style="margin: 0 10px;">
+        <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok" width="30" height="30">
+      </a>
+      <a href="https://twitter.com" target="_blank" style="margin: 0 10px;">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968830.png" alt="X (Twitter)" width="30" height="30">
+      </a>
+    </div>
+  </footer>
+
+  <!-- 🔽 Script for "আরও পড়ুন" -->
+  <script>
+  function toggleStory(button) {
+    const box = button.closest('.story-box');
+    const content = box.querySelector('.story-content');
+
+    if (box.classList.contains('expanded')) {
+      content.style.maxHeight = '17em'; // ← আগের অবস্থায় ফিরিয়ে দাও (১০ লাইন)
+      box.classList.remove('expanded');
+      button.textContent = "আরো পড়ুন";
+    } else {
+      content.style.maxHeight = content.scrollHeight + "px"; // ← পুরোটাই দেখাও
+      box.classList.add('expanded');
+      button.textContent = "কম দেখাও";
+    }
+  }
+</script>
+
+</body>
+</html>

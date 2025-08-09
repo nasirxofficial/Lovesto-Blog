@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>রোমান্টিক গল্প</title>
+  <style>
+    body {
+      font-family: 'Siyam Rupali', sans-serif;
+      background: #fff0f5;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #d6336c;
+      margin-bottom: 5px;
+    }
+    .subtitle {
+      text-align: center;
+      font-size: 16px;
+      color: #444;
+      margin-bottom: 30px;
+    }
+    .story-box {
+      background: #ffffff;
+      border: 1px solid #e0d7e5;
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 14px rgba(214,51,108,0.08);
+      position: relative;
+    }
+    .story-thumbnail {
+      width: 100%;
+      max-height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+      margin-bottom: 12px;
+    }
+    .story-title {
+      background-color: #ffe6ea;
+      padding: 10px;
+      font-size: 22px;
+      font-weight: 600;
+      color: #b3003b;
+      border-radius: 6px;
+      margin: 8px 0;
+      text-align: center; /* Added this */
+    }
+    .story-summary {
+      font-size: 14px;
+      color: #666;
+      margin: 8px 0;
+    }
+    .story-content {
+      font-size: 16px;
+      line-height: 1.5;
+      color: #333;
+      max-height: 80px;
+      overflow: hidden;
+      margin-bottom: 10px;
+      transition: all 0.3s ease;
+    }
+    .story-content.expanded {
+      max-height: 1000px;
+    }
+    .btn-readmore {
+      display: inline-block;
+      background: #ff4081;
+      color: white;
+      padding: 9px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+      margin-top: 6px;
+      transition: background .2s;
+      cursor: pointer;
+    }
+    .btn-readmore:hover {
+      background: #e91e3f;
+    }
+    .ad-container {
+      margin-top: 15px;
+      border: 1px solid #f0d6e5;
+      padding: 12px;
+      border-radius: 8px;
+      background: #fff5f9;
+    }
+    .ad-banner {
+      display: block;
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+    .ad-label {
+      font-size: 12px;
+      color: #888;
+      margin-top: 4px;
+      text-align: right;
+    }
+    .more-section {
+      text-align: center;
+      margin-top: 50px;
+      padding-bottom: 40px;
+    }
+    .more-label {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 8px;
+    }
+    .more-button {
+      background: #ff6600;
+      padding: 14px 30px;
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 17px;
+      display: inline-block;
+      box-shadow: 0 6px 18px rgba(255,102,0,0.4);
+      transition: filter .2s;
+    }
+    .more-button:hover {
+      filter: brightness(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>রোমান্টিক গল্প</h1>
+  <p class="subtitle">ভালোবাসার অনুভূতি নিয়ে সাজানো ৫টি ছোট্ট হৃদয়স্পর্শী গল্প। নিচের “আরও গল্প পড়ুন” বাটনে ক্লিক করলে তুমি আরো অনেক গল্প পাবে।</p>
+
+  <!-- গল্প বক্স শুরু -->
+  <div class="story-box">
+    <img src="images/thumb1.jpg" class="story-thumbnail" alt="গল্প ১ থাম্বনেল">
+    <div class="story-title">ভালবাসার শুরু</div>
+    <div class="story-summary">কলেজের প্রথম দিনেই দেখা, তখন থেকে উঠে আসা প্রত্যাশার গল্প।</div>
+    <div class="story-content">রাহুল আর মেহজাবিনের দেখা হয়েছিল লাইব্রেরির কোণে, যখন বইয়ের মধ্যে লুকানো এক অজানা হাসি তাদের কাছে পাখির মতো ভেসে এলো...</div>
+    <div class="btn-readmore">আরও পড়ুন</div>
+    <div class="ad-container">
+      <a href="https://your-affiliate-link.com" target="_blank">
+        <img src="https://via.placeholder.com/700x100?text=Romantic+Gift+Banner" class="ad-banner" alt="Romantic Gift Ad">
+      </a>
+      <div class="ad-label">Sponsored</div>
+    </div>
+  </div>
+
+  <!-- গল্প ২ -->
+  <div class="story-box">
+    <img src="images/thumb2.jpg" class="story-thumbnail" alt="গল্প ২ থাম্বনেল">
+    <div class="story-title">চোখে চোখে কথা</div>
+    <div class="story-summary">বাসস্টপে প্রতিদিন দেখা হলেও কথা হয়নি—একটি চিরকুট বদলে দিল সবকিছু।</div>
+    <div class="story-content">সকালবেলা ৮ টার ট্রাফিকের মাঝে ওর দিকে তাকানো ছিল এক অচেনা স্বপ্নের মতো। একদিন ও দিল এক চিরকুট, “তুমি কি আমার সাথে কথা বলবে?”...</div>
+    <div class="btn-readmore">আরও পড়ুন</div>
+    <div class="ad-container">
+      <a href="https://another-affiliate.com" target="_blank">
+        <img src="https://via.placeholder.com/700x100?text=Date+App+Banner" class="ad-banner" alt="Dating App Ad">
+      </a>
+      <div class="ad-label">Sponsored</div>
+    </div>
+  </div>
+
+  <!-- গল্প ৩ -->
+  <div class="story-box">
+    <img src="images/thumb3.jpg" class="story-thumbnail" alt="গল্প ৩ থাম্বনেল">
+    <div class="story-title">দূরত্বের ভালোবাসা</div>
+    <div class="story-summary">দেনা-নেয়ার নয়, জানার মধ্য দিয়ে সম্পর্ক গড়ে উঠল সাগরের ওপারে।</div>
+    <div class="story-content">“তুমিই আমার সকাল, তুমিই আমার রাত” — সেই মেইলগুলো পড়লে মনে হত ও দূরত্ব নয়, কাছাকাছি। প্রতিদিন তাদের চিঠি হয়ে উঠত প্রাণের সেতু...</div>
+    <div class="btn-readmore">আরও পড়ুন</div>
+    <div class="ad-container">
+      <a href="https://vpn-affiliate.com" target="_blank">
+        <img src="https://via.placeholder.com/700x100?text=Secure+VPN+Banner" class="ad-banner" alt="VPN Ad">
+      </a>
+      <div class="ad-label">Sponsored</div>
+    </div>
+  </div>
+
+  <!-- গল্প ৪ -->
+  <div class="story-box">
+    <img src="images/thumb4.jpg" class="story-thumbnail" alt="গল্প ৪ থাম্বনেল">
+    <div class="story-title">বন্ধুত্ব ও প্রকাশ</div>
+    <div class="story-summary">দীর্ঘদিনের বন্ধু তার ভালোবাসা জানালো এক নতুন সকালে।</div>
+    <div class="story-content">আরাফ আর সুমাইয়ার সম্পর্ক ছিল অদ্ভুত—বন্ধুত্ব আর অনুভূতির মাঝামাঝি। একদিন সুমাইয়া বলল, “আমি তোমাকে শুধু বন্ধু হিসেবেই চাই না...”...</div>
+    <div class="btn-readmore">আরও পড়ুন</div>
+    <div class="ad-container">
+      <a href="https://skill-course.com" target="_blank">
+        <img src="https://via.placeholder.com/700x100?text=Learn+New+Skill+Banner" class="ad-banner" alt="Course Ad">
+      </a>
+      <div class="ad-label">Sponsored</div>
+    </div>
+  </div>
+
+  <!-- গল্প ৫ -->
+  <div class="story-box">
+    <img src="images/thumb5.jpg" class="story-thumbnail" alt="গল্প ৫ থাম্বনেল">
+    <div class="story-title">শেষ চিঠি</div>
+    <div class="story-summary">একটা চিঠি বদলে দিলো জীবনের শেষ অধ্যায়, যেটা ছিল বিদায়ের প্রেম।</div>
+    <div class="story-content">“প্রিয় স্নেহা, তোমাকে ছাড়া আর কিছু শোনা যায় না...” — সেই চিঠিতে ছিল শেষ কথাগুলো, কিন্তু মনে হতো শুরু হচ্ছে নতুন এক অনুভূতি...</div>
+    <div class="btn-readmore">আরও পড়ুন</div>
+    <div class="ad-container">
+      <a href="https://giftshop-affiliate.com" target="_blank">
+        <img src="https://via.placeholder.com/700x100?text=Gift+Shop+Banner" class="ad-banner" alt="Gift Shop Ad">
+      </a>
+      <div class="ad-label">Sponsored</div>
+    </div>
+  </div>
+
+  <!-- আরো গল্প পেজে যাওয়ার সেকশন -->
+  <div class="more-section">
+    <div class="more-label">👉 আরও অনেক রোমান্টিক গল্প পেতে নিচের বাটনে ক্লিক করুন</div>
+    <a href="romantic2.html" class="more-button">আরো গল্প পড়ুন</a>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    document.querySelectorAll('.btn-readmore').forEach(button => {
+      button.addEventListener('click', () => {
+        const content = button.previousElementSibling;
+        content.classList.toggle('expanded');
+        button.textContent = content.classList.contains('expanded') ? 'লুকাও' : 'আরও পড়ুন';
+      });
+    });
+  </script>
+
+</body>
+</html>
